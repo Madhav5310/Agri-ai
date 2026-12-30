@@ -1,0 +1,6 @@
+{
+  "name": "Agri AI",
+  "description": "An offline-first, highly polished agricultural assistant for Indian farmers, offering mandi price listings, pathology scanning, farm management, and expert advisories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
